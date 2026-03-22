@@ -7,6 +7,7 @@ import "./globals.css";
 import { geistMono, geistSans, poppins } from "../../fonts/font";
 import Footer from "@/components/Footer";
 import Script from "next/script";
+import AOSProvider from "@/components/AOSProvider";
 export const value = {
   appendTo: "self",
 };
@@ -46,11 +47,13 @@ export default function RootLayout({ children }) {
         // ${geistSans.variable} ${geistMono.variable}
       >
         <PrimeReactProvider value={value}>
-          <Toaster />
-          <Navbar />
-          {/* <MobileNav /> */}
-          <StarParticles />
-          {children}
+          <AOSProvider>
+            <Toaster />
+            <Navbar />
+            {/* <MobileNav /> */}
+            <StarParticles />
+            {children}
+          </AOSProvider>
         </PrimeReactProvider>
       </body>
     </html>
