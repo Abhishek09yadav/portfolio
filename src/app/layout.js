@@ -8,6 +8,7 @@ import { geistMono, geistSans, poppins } from "../../fonts/font";
 import Footer from "@/components/Footer";
 import Script from "next/script";
 import AOSProvider from "@/components/AOSProvider";
+
 export const value = {
   appendTo: "self",
 };

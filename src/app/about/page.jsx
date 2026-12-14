@@ -3,6 +3,7 @@ import MyTimeline from "@/components/about/MyTimeline";
 import Footer from "@/components/Footer";
 import Image from "next/image";
 import React from "react";
+
 const Page = () => {
   return (
     <>
