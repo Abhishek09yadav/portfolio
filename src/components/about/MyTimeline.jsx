@@ -45,6 +45,14 @@ export default function MyTimeline() {
       details:
         "Built scalable MERN stack apps, integrated Razorpay, deployed on Render/Vercel.",
     },
+    {
+      status: "Frontend Developer at Nobel Software Systems",
+      date: "Nov 2025 – Dec 2026",
+      icon: "pi pi-briefcase",
+      color: "#26A69A",
+      details:
+        "Optimized GIS rendering for 60,000+ records and built reusable React components for API-driven dashboards.",
+    },
   ];
 
   return (
@@ -54,34 +62,34 @@ export default function MyTimeline() {
       </h2>
       <Timeline.Root align="alternate" className="w-full">
         {events.map((item, index) => (
-          <Timeline.Event
-            key={item.status}
-            className={`flex w-full items-stretch ${
+            <Timeline.Event
+              key={item.status}
+              className={`flex w-full items-stretch ${
               index % 2 === 1 ? "md:flex-row-reverse" : ""
-            }`}
-          >
+              }`}
+            >
             <Timeline.Opposite className="hidden w-[calc(50%-12px)] shrink-0 md:block" />
-            <Timeline.Separator className="flex w-6! shrink-0 flex-col items-center">
-              <Timeline.Marker className="z-10 flex items-center justify-center rounded-full p-2 bg-transparent!">
-                <span
-                  className="flex h-12 w-12 items-center justify-center rounded-full text-white"
-                  style={{ backgroundColor: item.color }}
-                >
-                  <i className={item.icon}></i>
-                </span>
-              </Timeline.Marker>
+              <Timeline.Separator className="flex w-6! shrink-0 flex-col items-center">
+                <Timeline.Marker className="z-10 flex items-center justify-center rounded-full p-2 bg-transparent!">
+                  <span
+                    className="flex h-12 w-12 items-center justify-center rounded-full text-white"
+                    style={{ backgroundColor: item.color }}
+                  >
+                    <i className={item.icon}></i>
+                  </span>
+                </Timeline.Marker>
               {index !== events.length - 1 && (
-                <Timeline.Connector className="w-0.5! flex-1 bg-purple-500/60" />
-              )}
-            </Timeline.Separator>
+                  <Timeline.Connector className="w-0.5! flex-1 bg-purple-500/60" />
+                )}
+              </Timeline.Separator>
             <Timeline.Content className="w-[calc(100%-24px)] shrink-0 px-4 md:w-[calc(50%-12px)]">
-              <div className="text-left py-4">
-                <h4 className="font-semibold">{item.status}</h4>
-                <p className="text-sm text-yellow-500">{item.date}</p>
-                <p className="mt-1">{item.details}</p>
-              </div>
-            </Timeline.Content>
-          </Timeline.Event>
+                <div className="text-left py-4">
+                  <h4 className="font-semibold">{item.status}</h4>
+                  <p className="text-sm text-yellow-500">{item.date}</p>
+                  <p className="mt-1">{item.details}</p>
+                </div>
+              </Timeline.Content>
+            </Timeline.Event>
         ))}
       </Timeline.Root>
     </div>
