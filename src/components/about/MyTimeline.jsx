@@ -52,19 +52,17 @@ export default function MyTimeline() {
       <h2 className="text-4xl py-4 font-bold mb-6">
         Education and Work Timeline
       </h2>
-      <Timeline.Root align="alternate" className="flex w-full flex-col">
+      <Timeline.Root align="alternate" className="w-full">
         {events.map((item, index) => (
           <Timeline.Event
             key={item.status}
-            className="grid w-full grid-cols-[24px_minmax(0,1fr)] items-stretch md:grid-cols-[minmax(0,1fr)_24px_minmax(0,1fr)]"
+            className={`flex w-full items-stretch ${
+              index % 2 === 1 ? "md:flex-row-reverse" : ""
+            }`}
           >
-            <Timeline.Opposite
-              className={`hidden md:block md:row-start-1 ${
-                index % 2 === 1 ? "md:col-start-3" : "md:col-start-1"
-              }`}
-            />
-            <Timeline.Separator className="col-start-1 row-start-1 flex !w-6 flex-col items-center md:col-start-2">
-              <Timeline.Marker className="z-10 flex items-center justify-center rounded-full p-2 !bg-transparent">
+            <Timeline.Opposite className="hidden w-[calc(50%-12px)] shrink-0 md:block" />
+            <Timeline.Separator className="flex w-6! shrink-0 flex-col items-center">
+              <Timeline.Marker className="z-10 flex items-center justify-center rounded-full p-2 bg-transparent!">
                 <span
                   className="flex h-12 w-12 items-center justify-center rounded-full text-white"
                   style={{ backgroundColor: item.color }}
@@ -73,14 +71,10 @@ export default function MyTimeline() {
                 </span>
               </Timeline.Marker>
               {index !== events.length - 1 && (
-                <Timeline.Connector className="!w-0.5 flex-1 bg-purple-500/60" />
+                <Timeline.Connector className="w-0.5! flex-1 bg-purple-500/60" />
               )}
             </Timeline.Separator>
-            <Timeline.Content
-              className={`col-start-2 row-start-1 min-w-0 px-4 md:row-start-1 ${
-                index % 2 === 1 ? "md:col-start-1" : "md:col-start-3"
-              }`}
-            >
+            <Timeline.Content className="w-[calc(100%-24px)] shrink-0 px-4 md:w-[calc(50%-12px)]">
               <div className="text-left py-4">
                 <h4 className="font-semibold">{item.status}</h4>
                 <p className="text-sm text-yellow-500">{item.date}</p>
