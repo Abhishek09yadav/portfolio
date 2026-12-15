@@ -2,6 +2,8 @@
 import React from "react";
 import { Timeline } from "primereact/timeline";
 
+// PrimeUI license banner is suppressed via NEXT_PUBLIC_PRIMEUI_LICENSE in .env
+
 export default function MyTimeline() {
   const events = [
     {
@@ -44,37 +46,39 @@ export default function MyTimeline() {
         "Built scalable MERN stack apps, integrated Razorpay, deployed on Render/Vercel.",
     },
   ];
-  const customizedContent = (item) => {
-    return (
-      <div className="text-left py-4 ">
-        <h4 className="font-semibold">{item.status}</h4>
-        <p className="text-sm text-yellow-500">{item.date}</p>
-        <p className="mt-1">{item.details}</p>
-      </div>
-    );
-  };
-  const customizedMarker = (item) => {
-    return (
-      <span
-        className="flex p-2 items-center justify-center rounded-full "
-        style={{ backgroundColor: item.color }}
-      >
-        <i className={item.icon}></i>
-      </span>
-    );
-  };
+
   return (
-    <div className="card mx-auto mt-6 ">
+    <div className="card mx-auto mt-6 w-full">
       <h2 className="text-4xl py-4 font-bold mb-6">
         Education and Work Timeline
       </h2>
-      <Timeline
-        value={events}
-        align="alternate"
-        content={customizedContent}
-        marker={customizedMarker}
-        className="w-full"
-      />
+      <Timeline.Root align="alternate" className="w-full">
+        {events.map((item, index) => (
+          <Timeline.Event key={item.status}>
+            <Timeline.Opposite />
+            <Timeline.Separator className="flex !w-6 shrink-0 flex-col items-center">
+              <Timeline.Marker className="z-10 flex items-center justify-center rounded-full p-2 !bg-transparent">
+                <span
+                  className="flex h-12 w-12 items-center justify-center rounded-full text-white"
+                  style={{ backgroundColor: item.color }}
+                >
+                  <i className={item.icon}></i>
+                </span>
+              </Timeline.Marker>
+              {index !== events.length - 1 && (
+                <Timeline.Connector className="!w-0.5 flex-1 bg-purple-500/60" />
+              )}
+            </Timeline.Separator>
+            <Timeline.Content className="[&[data-align='left']]:pr-4 [&[data-align='right']]:pl-4 [&[data-align='alternate']]:px-4">
+              <div className="text-left py-4">
+                <h4 className="font-semibold">{item.status}</h4>
+                <p className="text-sm text-yellow-500">{item.date}</p>
+                <p className="mt-1">{item.details}</p>
+              </div>
+            </Timeline.Content>
+          </Timeline.Event>
+        ))}
+      </Timeline.Root>
     </div>
   );
 }

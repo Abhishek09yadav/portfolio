@@ -10,7 +10,7 @@ const AboutHeading = () => {
           About Me
         </h2>
         <p className="text-lg md:text-xl text-gray-300 leading-relaxed">
-          I'm{" "}
+          I&apos;m{" "}
           <span className="text-blue-400 font-semibold">Abhishek Yadav</span>, a
           passionate full stack developer with experience in building responsive
           web applications using technologies like

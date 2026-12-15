@@ -1,7 +1,6 @@
 "use client";
 import React from "react";
 import "./Skills.css";
-import { Tooltip } from "primereact/tooltip";
 import { techStack, tools } from "./skillData";
 import { useRouter } from "next/navigation";
 

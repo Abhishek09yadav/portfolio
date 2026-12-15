@@ -7,7 +7,7 @@ const ProjectHeading = () => {
         My Recent <strong className="text-purple-600">Works </strong>
       </h1>
       <p>
-        Here are a few Projects I've worked on recently.
+        Here are a few Projects I&apos;ve worked on recently.
       </p>{" "}
     </div>
   );
