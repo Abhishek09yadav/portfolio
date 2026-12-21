@@ -9,6 +9,8 @@ import {
   SiRedux,
   SiMongodb,
   SiExpress,
+  SiMapbox,
+  SiSourcetree,
 } from "react-icons/si";
 import { VscVscode } from "react-icons/vsc";
 
@@ -23,7 +25,6 @@ export const techStack = [
     icon: <FaCss3 size={40} color="#264de4" />,
     bg: "rgba(38, 77, 228, 0.125)", // or "#264de420"
   },
-
   {
     name: "JavaScript",
     icon: <IoLogoJavascript size={40} color="#f7df1e" />,
@@ -69,6 +70,11 @@ export const techStack = [
     icon: <SiRedux size={40} color="#764abc" />,
     bg: "#764abc20",
   },
+  {
+    name: "Mapbox",
+    icon: <SiMapbox size={40} color="#4264fb" />,
+    bg: "#4264fb20",
+  },
 ];
 
 export const tools = [
@@ -81,6 +87,11 @@ export const tools = [
     name: "GitHub",
     icon: <SiGithub size={40} color="#ffffff" />,
     bg: "#ffffff20",
+  },
+  {
+    name: "Sourcetree",
+    icon: <SiSourcetree size={40} color="#0052cc" />,
+    bg: "#0052cc20",
   },
   {
     name: "Postman",
