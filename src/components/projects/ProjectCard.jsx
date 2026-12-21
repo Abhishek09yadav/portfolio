@@ -3,7 +3,7 @@ import Image from "next/image";
 import { FaGithub, FaExternalLinkAlt } from "react-icons/fa";
 const ProjectCard = ({ project }) => {
   return (
-    <div className="group min-h-[410px] relative max-w-sm w-full rounded-2xl border border-blue-300 bg-gradient-to-br from-slate-900 to-slate-800 overflow-hidden shadow-md hover:shadow-md hover:shadow-customColor transition-all duration-300 space-y-4">
+    <div className="group min-h-102.5 relative max-w-sm w-full rounded-2xl border border-blue-300 bg-linear-to-br from-slate-900 to-slate-800 overflow-hidden shadow-md hover:shadow-md hover:shadow-customColor transition-all duration-300 space-y-4">
       <Image
         src={project.image || "https://placehold.co/600x400"}
         alt={project.title}

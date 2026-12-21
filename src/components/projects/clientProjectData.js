@@ -19,7 +19,6 @@ export const clientProjectData = [
     startDate: "Jun 2025",
     endDate: "July 2025",
     github: "",
-    demo: "https://orrito.vercel.app",
     status: "completed",
   },
 
@@ -53,7 +52,6 @@ export const clientProjectData = [
     startDate: "Feb 2025",
     endDate: "March 2025",
     github: "",
-    demo: "https://travel-idea-alpha.vercel.app/",
     status: "completed",
   },
   {
@@ -75,7 +73,7 @@ export const clientProjectData = [
     startDate: "Jun 2025",
     endDate: "July 2025",
     github: "",
-    demo: "https://rajgircryogenic.co.in",
+    demo: "https://www.rajgirgases.com",
     status: "completed",
   },
   {
@@ -86,7 +84,7 @@ export const clientProjectData = [
     startDate: "Mar 2025",
     endDate: "Apr 2025",
     github: "",
-    demo: "https://roopalthecoach.com",
+    demo: "https://roopal-finance.vercel.app/",
     status: "completed",
   },
   {
@@ -97,7 +95,6 @@ export const clientProjectData = [
     startDate: "June 2025",
     endDate: "June 2025",
     github: "",
-    demo: "https://tba-india.org",
     status: "completed",
   },
   {
