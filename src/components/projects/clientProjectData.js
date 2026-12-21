@@ -1,16 +1,6 @@
 // app/components/projectData.js
 export const clientProjectData = [
-  // {
-  //   title: "Jaipur Chakki",
-  //   description:
-  //     "An ecommerce grocery platform with real-time dispatch/order flow, store partner dashboard, and biker order assignment.",
-  //   image: "/img/client_proj_img/jaipurchakki.png",
-  //   startDate: "Jan 2024",
-  //   endDate: "Apr 2024",
-  //   github: "",
-  //   demo: "https://jaipurchakki.in",
-  //   status: "completed",
-  // },
+
   {
     title: "Oritto",
     description:
@@ -21,7 +11,6 @@ export const clientProjectData = [
     github: "",
     status: "completed",
   },
-
   {
     title: "Navkar E-Store",
     description:
@@ -62,7 +51,6 @@ export const clientProjectData = [
     startDate: "Jan 2025",
     endDate: "Feb 2025",
     github: "",
-    demo: "https://plywoodwale.com",
     status: "completed",
   },
   {
@@ -105,7 +93,6 @@ export const clientProjectData = [
     startDate: "Apr 2025",
     endDate: "May 2025",
     github: "",
-    demo: "https://timelessfurnishing.in",
     status: "completed",
   },
   {
@@ -116,7 +103,6 @@ export const clientProjectData = [
     startDate: "jan 2025",
     endDate: "Feb 2025",
     github: "",
-    demo: "https://ummedclubkota.com",
     status: "completed",
   },
 ];
